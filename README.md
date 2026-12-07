@@ -52,26 +52,30 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ## CIRCUIT DIAGRAMS
 
 ### Half wave rectifier without filter
+<img width="1043" height="551" alt="Screenshot 2026-12-07 122751" src="https://github.com/user-attachments/assets/b71e8f9a-dd01-4b2f-a3bd-26251716f064" />
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+<img width="1032" height="467" alt="Screenshot 2026-12-07 122815" src="https://github.com/user-attachments/assets/929fb4d2-0e08-4a27-b0ec-c2ebdd0b67ac" />
+
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+<img width="972" height="412" alt="Screenshot 2026-12-07 122841" src="https://github.com/user-attachments/assets/fa5042c6-ef99-447d-8091-3e79d61d3836" />
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
+<img width="977" height="465" alt="Screenshot 2026-12-07 122911" src="https://github.com/user-attachments/assets/6136d482-a322-41a3-b5e1-97b8e01f6d85" />
+
 
 **Figure 4:** Full wave bridge rectifier with filter
 
@@ -81,25 +85,28 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier without filter – waveform
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+<img width="1052" height="552" alt="Screenshot 2026-12-07 122956" src="https://github.com/user-attachments/assets/52ab955c-26d8-4fbd-beed-708d90a436ee" />
+
 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
+<img width="1046" height="555" alt="Screenshot 2026-12-07 123013" src="https://github.com/user-attachments/assets/722c695a-d7a7-4541-9762-33a1b9cc5d94" />
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter – waveform
+<img width="1043" height="557" alt="Screenshot 2026-12-07 123030" src="https://github.com/user-attachments/assets/7b08a7b8-5ff2-4649-9126-1c33d28ca7a3" />
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
+<img width="1047" height="562" alt="Screenshot 2026-12-07 123046" src="https://github.com/user-attachments/assets/4b429e71-0d22-4376-8272-ced469c5abe0" />
+
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
